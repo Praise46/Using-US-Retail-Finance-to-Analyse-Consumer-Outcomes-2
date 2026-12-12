@@ -7,7 +7,7 @@ from sklearn.decomposition import NMF
 from sklearn.linear_model import LogisticRegression
 from sklearn.naive_bayes import ComplementNB
 from sklearn.metrics import classification_report, roc_auc_score, cohen_kappa_score
-FOLDER = "/Users/jesutofunmiawodein/Documents/Masters in Data Analytics NCI Main/Semester 2/Macheine Learning/Dataset"
+FOLDER = "/Users/************/Documents/Masters in Data Analytics NCI Main/Semester 2/Macheine Learning/Dataset"
 files = glob.glob(FOLDER + "/*.csv")
 print ("Files found:", files)
 tables = []
