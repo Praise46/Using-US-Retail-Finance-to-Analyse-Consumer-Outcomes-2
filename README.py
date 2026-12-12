@@ -18,7 +18,7 @@ for file in files:
 data = pd.concat(tables)
 print(data.columns.tolist())
 
-#Data Cleaning
+***Data Cleaning***
 data["date_received"] = pd.to_datetime(data["date_received"], format="mixed")
 data = data[data["date_received"].dt.year ==2025]
 data = data.dropna(subset=["consumer_complaint_narrative", "company_response_to_consumer"])
